@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Single configuration location for every external URL used by the app.
+
+        Profile links are taken from the portfolio content and are verified.
+        Project links are intentionally empty until a verified repository or
+        live-demo URL is supplied; the app never renders an external action for
+        a link that is not configured.
+    -->
+
+    <string name="link_github_profile" translatable="false">https://github.com/bilal3110</string>
+    <string name="link_linkedin_profile" translatable="false">https://www.linkedin.com/in/bilal-aqeel</string>
+    <string name="link_instagram_profile" translatable="false">https://www.instagram.com/bilalaqeel.dev</string>
+    <string name="link_portfolio_site" translatable="false">https://bilaldeveloper.vercel.app</string>
+    <string name="link_x_profile" translatable="false">https://x.com/bilaal_dev</string>
+    <string name="link_whatsapp" translatable="false">https://wa.me/923349877300</string>
+
+    <string name="link_project_visitor_ghost" translatable="false"></string>
+    <string name="link_project_partsfinder" translatable="false"></string>
+    <string name="link_project_cashpot" translatable="false"></string>
+    <string name="link_project_stockpilot" translatable="false"></string>
+
+</resources>

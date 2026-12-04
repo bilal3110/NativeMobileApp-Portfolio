@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= Application ================= -->
+    <string name="app_name">Bilal Aqeel</string>
+
+    <!-- ================= Navigation ================= -->
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_experience">Experience</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_testimonials">Feedback</string>
+
+    <!-- ================= Profile ================= -->
+    <string name="profile_name">Bilal Aqeel</string>
+    <string name="profile_initials">BA</string>
+    <string name="profile_headline">Backend Engineering · SaaS · AI Solutions</string>
+    <string name="profile_intro">I build SaaS products, business applications, and AI-powered solutions.</string>
+    <string name="profile_hero_line">Building practical software products and AI-powered applications.</string>
+    <string name="profile_availability">Open to freelance projects · Remote collaboration · Full-time opportunities</string>
+    <string name="profile_location">Faisalabad, Punjab, Pakistan</string>
+    <string name="profile_working_preference">Remote worldwide · UTC+5</string>
+    <string name="profile_email">bilalaqeel.dev@gmail.com</string>
+    <string name="profile_phone">+92-334-9877300</string>
+
+    <!-- ================= Shared actions ================= -->
+    <string name="action_view_projects">View projects</string>
+    <string name="action_contact_me">Contact me</string>
+    <string name="action_copy_email">Copy email</string>
+    <string name="action_email_copied">Email address copied to clipboard</string>
+    <string name="action_expand">Expand</string>
+    <string name="action_collapse">Collapse</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_view_all">View all</string>
+    <string name="action_open_link">Open link</string>
+    <string name="action_back">Back</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- ================= Home ================= -->
+    <string name="home_greeting_eyebrow">Developer portfolio</string>
+    <string name="home_availability_label">Available</string>
+    <string name="home_actions_primary">Projects</string>
+    <string name="home_actions_secondary">Contact me</string>
+    <string name="home_facts_title">Quick facts</string>
+    <string name="home_fact_years_value">2+</string>
+    <string name="home_fact_years_label">Development experience</string>
+    <string name="home_fact_projects_value">10+</string>
+    <string name="home_fact_projects_label">Projects</string>
+    <string name="home_fact_clients_value">UAE · USA</string>
+    <string name="home_fact_clients_label">International client collaboration</string>
+    <string name="home_featured_title">Featured work</string>
+    <string name="home_featured_subtitle">Selected SaaS products, client work, and AI applications.</string>
+    <string name="home_explore_title">Explore</string>
+    <string name="home_link_projects">Projects</string>
+    <string name="home_link_skills">Skills</string>
+    <string name="home_link_experience">Experience</string>
+    <string name="home_link_contact">Contact</string>
+    <string name="home_feedback_title">Client feedback</string>
+    <string name="home_feedback_rating">5.0</string>
+    <string name="home_feedback_person">Murad Faridi · CEO, BixoSoft</string>
+    <string name="home_feedback_action">Read client feedback</string>
+
+    <!-- ================= About ================= -->
+    <string name="about_title">About me</string>
+    <string name="about_bio">I am a Software Engineer focused on backend development, SaaS applications, and AI-powered software. I enjoy turning business requirements into practical, maintainable applications.</string>
+    <string name="about_values_title">What I value</string>
+    <string name="about_value_architecture">Understandable architecture</string>
+    <string name="about_value_database">Reliable database design</string>
+    <string name="about_value_communication">Clear communication</string>
+    <string name="about_value_problems">Solutions that address real problems</string>
+    <string name="about_education_title">Education</string>
+    <string name="about_education_degree">BS Software Engineering</string>
+    <string name="about_education_institution">University of Faisalabad</string>
+    <string name="about_experience_title">Experience snapshot</string>
+    <string name="about_experience_action">View full experience</string>
+    <string name="about_services_title">What I do</string>
+    <string name="about_services_action">View all services</string>
+    <string name="about_approach_title">How I approach software</string>
+    <string name="about_approach_intro">Six principles that shape how I build.</string>
+
+    <!-- ================= Approach principles ================= -->
+    <string name="approach_1_title">Understand the business</string>
+    <string name="approach_1_body">Build around the actual workflow.</string>
+    <string name="approach_2_title">Build maintainable systems</string>
+    <string name="approach_2_body">Keep code and architecture understandable.</string>
+    <string name="approach_3_title">Design around data and logic</string>
+    <string name="approach_3_body">Use sound data structures and consistent business rules.</string>
+    <string name="approach_4_title">Treat APIs as product interfaces</string>
+    <string name="approach_4_body">Make service behavior predictable.</string>
+    <string name="approach_5_title">Automate where it makes sense</string>
+    <string name="approach_5_body">Use AI and automation to solve real tasks.</string>
+    <string name="approach_6_title">Take ownership</string>
+    <string name="approach_6_body">Understand requirements, communicate progress, and deliver useful functionality.</string>
+
+    <!-- ================= Projects ================= -->
+    <string name="projects_title">Selected work</string>
+    <string name="projects_subtitle">A selection of SaaS products, business systems, and practical software projects.</string>
+    <string name="projects_filter_all">All</string>
+    <string name="projects_filter_saas">SaaS &amp; Platforms</string>
+    <string name="projects_filter_client">Client Work</string>
+    <string name="projects_filter_business">Business Systems</string>
+    <string name="projects_filter_ai">AI &amp; ML</string>
+    <string name="projects_more_title">More projects</string>
+    <string name="projects_empty_title">Nothing in this category yet</string>
+    <string name="projects_empty_body">Try another filter to see more of my work.</string>
+    <string name="projects_badge_private">Private</string>
+    <string name="projects_badge_featured">Featured</string>
+    <string name="projects_badge_internship">Internship</string>
+    <string name="projects_badge_client">Client</string>
+    <string name="projects_badge_personal">Personal</string>
+
+    <!-- ================= Project detail ================= -->
+    <string name="detail_section_overview">Overview</string>
+    <string name="detail_section_problem">Problem</string>
+    <string name="detail_section_approach">Approach</string>
+    <string name="detail_section_highlights">Engineering highlights</string>
+    <string name="detail_section_stack">Technology stack</string>
+    <string name="detail_label_role">Role</string>
+    <string name="detail_label_engagement">Engagement</string>
+    <string name="detail_label_organization">Organization</string>
+    <string name="detail_label_market">Market</string>
+    <string name="detail_link_unavailable">External link not configured</string>
+    <string name="detail_error_missing">This project could not be found.</string>
+    <string name="detail_private_note">Some implementation details are private and intentionally not disclosed.</string>
+
+    <!-- ================= Project 1: VisitorGhost AI ================= -->
+    <string name="project_visitor_ghost_name">VisitorGhost AI</string>
+    <string name="project_visitor_ghost_category">AI SaaS · Internship contribution</string>
+    <string name="project_visitor_ghost_summary">AI-powered website auditing that turns browser inspections into structured findings and branded PDF reports.</string>
+    <string name="project_visitor_ghost_role">Laravel Developer Intern</string>
+    <string name="project_visitor_ghost_engagement">Internship contribution</string>
+    <string name="project_visitor_ghost_organization">BixoSoft</string>
+    <string name="project_visitor_ghost_overview">AI-powered website auditing that turns browser inspections into structured findings and branded PDF reports.</string>
+    <string name="project_visitor_ghost_problem">Website audits produce large volumes of raw browser inspection data that has to become something a client can actually read and act on.</string>
+    <string name="project_visitor_ghost_approach">Browser automation collects inspection data, AI analysis converts it into structured findings, and the results are shared as branded PDF reports.</string>
+    <string name="project_visitor_ghost_h1">Laravel 12 backend and REST APIs</string>
+    <string name="project_visitor_ghost_h2">Playwright browser scanning</string>
+    <string name="project_visitor_ghost_h3">Gemini API analysis</string>
+    <string name="project_visitor_ghost_h4">Redis queues and background processing</string>
+    <string name="project_visitor_ghost_h5">Multi-tenant workspace architecture</string>
+    <string name="project_visitor_ghost_h6">Signed report-sharing links</string>
+    <string name="project_visitor_ghost_stack_1">Laravel 12</string>
+    <string name="project_visitor_ghost_stack_2">PHP 8.2</string>
+    <string name="project_visitor_ghost_stack_3">MySQL</string>
+    <string name="project_visitor_ghost_stack_4">Redis</string>
+    <string name="project_visitor_ghost_stack_5">Playwright</string>
+    <string name="project_visitor_ghost_stack_6">Gemini API</string>
+
+    <!-- ================= Project 2: PartsFinder ================= -->
+    <string name="project_partsfinder_name">PartsFinder</string>
+    <string name="project_partsfinder_category">Client work · Automotive marketplace</string>
+    <string name="project_partsfinder_summary">A marketplace connecting car owners with spare-parts suppliers through structured vehicle and parts inquiries.</string>
+    <string name="project_partsfinder_role">Full Stack Developer</string>
+    <string name="project_partsfinder_engagement">Client work</string>
+    <string name="project_partsfinder_market">UAE</string>
+    <string name="project_partsfinder_overview">A marketplace connecting car owners with spare-parts suppliers through structured vehicle and parts inquiries.</string>
+    <string name="project_partsfinder_problem">Car owners need a dependable way to identify the correct spare part and reach the right supplier for a quote, without long back-and-forth over scattered listings.</string>
+    <string name="project_partsfinder_approach">Vehicle selection narrows the request down, batch inquiries are submitted to suppliers in one step, and quotes are handed back through WhatsApp.</string>
+    <string name="project_partsfinder_h1">Multi-step vehicle selection</string>
+    <string name="project_partsfinder_h2">Batch parts inquiry submission</string>
+    <string name="project_partsfinder_h3">Supplier portal and inquiry management</string>
+    <string name="project_partsfinder_h4">WhatsApp quote transmission</string>
+    <string name="project_partsfinder_stack_1">Laravel 10</string>
+    <string name="project_partsfinder_stack_2">MySQL</string>
+    <string name="project_partsfinder_stack_3">Blade</string>
+    <string name="project_partsfinder_stack_4">Vite</string>
+    <string name="project_partsfinder_stack_5">DomPDF</string>
+    <string name="project_partsfinder_stack_6">Sanctum</string>
+    <string name="project_partsfinder_stack_7">WhatsApp API</string>
+
+    <!-- ================= Project 3: CashPot ================= -->
+    <string name="project_cashpot_name">CashPot</string>
+    <string name="project_cashpot_category">Client work · Gaming platform</string>
+    <string name="project_cashpot_summary">A multi-level gaming platform management system with role-specific access and wallet workflows.</string>
+    <string name="project_cashpot_role">Backend Architect</string>
+    <string name="project_cashpot_engagement">Client work</string>
+    <string name="project_cashpot_overview">A multi-level gaming platform management system with role-specific access and wallet workflows.</string>
+    <string name="project_cashpot_problem">A multi-level gaming platform needs every participant level to see and act on only the data and workflows that belong to their role.</string>
+    <string name="project_cashpot_approach">Separate authentication guards keep admin, distributor, agent, and player access apart, while role-based access control governs coin wallets, recharges, and redemptions.</string>
+    <string name="project_cashpot_h1">Admin, Distributor, Agent, and Player roles</string>
+    <string name="project_cashpot_h2">Multi-guard authentication</string>
+    <string name="project_cashpot_h3">Role-based access control</string>
+    <string name="project_cashpot_h4">Coin wallet management</string>
+    <string name="project_cashpot_h5">Recharge and redeem workflows</string>
+    <string name="project_cashpot_h6">Game integrations and gameplay-state synchronization</string>
+    <string name="project_cashpot_stack_1">Laravel 9</string>
+    <string name="project_cashpot_stack_2">PHP 8.1</string>
+    <string name="project_cashpot_stack_3">MySQL</string>
+    <string name="project_cashpot_stack_4">Multi-Guard Auth</string>
+    <string name="project_cashpot_stack_5">RBAC</string>
+
+    <!-- ================= Project 4: StockPilot ================= -->
+    <string name="project_stockpilot_name">StockPilot</string>
+    <string name="project_stockpilot_category">Personal project · Open source</string>
+    <string name="project_stockpilot_summary">Inventory and order management for products, suppliers, customers, purchases, and sales.</string>
+    <string name="project_stockpilot_engagement">Personal project · Open source</string>
+    <string name="project_stockpilot_overview">Inventory and order management for products, suppliers, customers, purchases, and sales.</string>
+    <string name="project_stockpilot_problem">A product business needs one reliable place to track stock, suppliers, customers, purchases, and sales instead of separate disconnected records.</string>
+    <string name="project_stockpilot_approach">A Filament admin interface manages the master data and the purchase and sales workflows, with inventory adjusting automatically and low-stock thresholds flagging what needs attention.</string>
+    <string name="project_stockpilot_h1">Product, supplier, and customer management</string>
+    <string name="project_stockpilot_h2">Purchase and sales workflows</string>
+    <string name="project_stockpilot_h3">Automated inventory adjustments</string>
+    <string name="project_stockpilot_h4">Low-stock thresholds</string>
+    <string name="project_stockpilot_h5">Operational dashboard and analytics</string>
+    <string name="project_stockpilot_stack_1">Laravel</string>
+    <string name="project_stockpilot_stack_2">PHP</string>
+    <string name="project_stockpilot_stack_3">MySQL</string>
+    <string name="project_stockpilot_stack_4">Filament</string>
+
+    <!-- ================= Additional projects ================= -->
+    <string name="project_zameendesk_name">ZameenDesk</string>
+    <string name="project_zameendesk_category">Personal project · Business systems</string>
+    <string name="project_zameendesk_summary">Real estate management ERP for property listings, transactions, financial records, and client histories.</string>
+    <string name="project_zameendesk_engagement">Personal project</string>
+    <string name="project_zameendesk_overview">Real estate management ERP for property listings, transactions, financial records, and client histories.</string>
+    <string name="project_zameendesk_problem">Property businesses juggle listings, transactions, money, and client history across separate records, which makes the full picture hard to keep straight.</string>
+    <string name="project_zameendesk_approach">A single ERP brings property listings, transaction records, financial records, and client histories together so the business has one view of every deal.</string>
+    <string name="project_zameendesk_h1">Property listing management</string>
+    <string name="project_zameendesk_h2">Transaction and financial records</string>
+    <string name="project_zameendesk_h3">Client history tracking</string>
+
+    <string name="project_devblogs_name">DevBlogs</string>
+    <string name="project_devblogs_category">Personal project · Platforms</string>
+    <string name="project_devblogs_summary">Developer knowledge-sharing platform with publishing, interaction, and a shared content feed.</string>
+    <string name="project_devblogs_engagement">Personal project</string>
+    <string name="project_devblogs_overview">Developer knowledge-sharing platform with publishing, interaction, and a shared content feed.</string>
+    <string name="project_devblogs_problem">Developers who write about their work need somewhere to publish it and somewhere to read what other developers are learning.</string>
+    <string name="project_devblogs_approach">Publishing tools handle the writing, interaction tools handle the response, and a shared feed brings everything together for readers.</string>
+    <string name="project_devblogs_h1">Publishing tools</string>
+    <string name="project_devblogs_h2">Reader interaction</string>
+    <string name="project_devblogs_h3">Shared content feed</string>
+
+    <string name="project_mediavault_name">MediaVault</string>
+    <string name="project_mediavault_category">Personal project · Applications</string>
+    <string name="project_mediavault_summary">Media management application built with FastAPI and Vue, with authenticated operations and cloud image storage.</string>
+    <string name="project_mediavault_engagement">Personal project</string>
+    <string name="project_mediavault_overview">Media management application built with FastAPI and Vue, with authenticated operations and cloud image storage.</string>
+    <string name="project_mediavault_problem">Media libraries quickly outgrow local folders, and operations over them need authentication rather than open access.</string>
+    <string name="project_mediavault_approach">A FastAPI backend exposes authenticated media operations, Vue drives the interface, and image assets are kept in cloud storage.</string>
+    <string name="project_mediavault_h1">Authenticated media operations</string>
+    <string name="project_mediavault_h2">Cloud image storage</string>
+    <string name="project_mediavault_h3">Vue management interface</string>
+    <string name="project_mediavault_stack_1">FastAPI</string>
+    <string name="project_mediavault_stack_2">Python</string>
+    <string name="project_mediavault_stack_3">Vue</string>
+
+    <string name="project_plantrecognition_name">Plant Recognition System</string>
+    <string name="project_plantrecognition_category">Personal project · AI &amp; ML</string>
+    <string name="project_plantrecognition_summary">Web application connecting a PHP interface with Python machine-learning functionality for plant identification.</string>
+    <string name="project_plantrecognition_engagement">Personal project</string>
+    <string name="project_plantrecognition_overview">Web application connecting a PHP interface with Python machine-learning functionality for plant identification.</string>
+    <string name="project_plantrecognition_problem">Identifying a plant from a photo needs a model, while the surrounding web experience needs a normal web interface.</string>
+    <string name="project_plantrecognition_approach">A PHP interface handles the web experience and hands the image to Python machine-learning functionality that returns the identification.</string>
+    <string name="project_plantrecognition_h1">PHP web interface</string>
+    <string name="project_plantrecognition_h2">Python machine-learning integration</string>
+    <string name="project_plantrecognition_h3">Plant identification flow</string>
+    <string name="project_plantrecognition_stack_1">PHP</string>
+    <string name="project_plantrecognition_stack_2">Python</string>
+
+    <string name="project_rootmd_name">RootMD</string>
+    <string name="project_rootmd_category">Client work · Business website</string>
+    <string name="project_rootmd_summary">Website for a US medical billing company, designed to communicate services and generate business inquiries.</string>
+    <string name="project_rootmd_engagement">Client work</string>
+    <string name="project_rootmd_market">USA</string>
+    <string name="project_rootmd_overview">Website for a US medical billing company, designed to communicate services and generate business inquiries.</string>
+    <string name="project_rootmd_problem">A medical billing company needs to explain what it does in a way that turns visitors into business inquiries.</string>
+    <string name="project_rootmd_approach">The site presents services clearly and guides visitors into an inquiry path that keeps the conversation moving.</string>
+    <string name="project_rootmd_h1">Service-focused content structure</string>
+    <string name="project_rootmd_h2">Business inquiry flow</string>
+
+    <!-- ================= Livestock project ================= -->
+    <string name="project_livestock_name">Livestock Heat Stress Monitoring</string>
+    <string name="project_livestock_summary">IoT monitoring and cooling alerts</string>
+    <string name="project_livestock_overview">IoT monitoring and cooling alerts</string>
+    <string name="project_livestock_h1">IoT monitoring</string>
+    <string name="project_livestock_h2">Cooling alerts</string>
+
+    <!-- ================= Skills ================= -->
+    <string name="skills_title">Technical expertise</string>
+    <string name="skills_subtitle">Technology follows the job to be done.</string>
+    <string name="skills_filter_all">All</string>
+    <string name="skills_group_backend">Backend Engineering</string>
+    <string name="skills_group_ai">AI &amp; Python</string>
+    <string name="skills_group_frontend">Frontend Development</string>
+    <string name="skills_group_data">Databases &amp; Processing</string>
+    <string name="skills_group_tools">Tools &amp; Automation</string>
+    <string name="skills_backend_desc">Backend applications, business logic, authentication, APIs, and database workflows.</string>
+    <string name="skills_ai_desc">AI capabilities integrated into applications and existing backend workflows.</string>
+    <string name="skills_frontend_desc">Dashboards, management panels, interactive forms, and API-driven interfaces.</string>
+    <string name="skills_data_desc">Relational data design, application data structures, and background processing.</string>
+    <string name="skills_tools_desc">Version control, API testing, containerization, frontend tooling, and browser automation.</string>
+    <string name="skill_backend_1">Laravel</string>
+    <string name="skill_backend_2">PHP</string>
+    <string name="skill_backend_3">OOP</string>
+    <string name="skill_backend_4">MVC</string>
+    <string name="skill_backend_5">REST APIs</string>
+    <string name="skill_backend_6">Sanctum</string>
+    <string name="skill_backend_7">RBAC</string>
+    <string name="skill_ai_1">Python</string>
+    <string name="skill_ai_2">FastAPI</string>
+    <string name="skill_ai_3">Gemini API</string>
+    <string name="skill_ai_4">OpenAI API</string>
+    <string name="skill_ai_5">Claude API</string>
+    <string name="skill_ai_6">LLM integrations</string>
+    <string name="skill_frontend_1">Vue.js</string>
+    <string name="skill_frontend_2">JavaScript</string>
+    <string name="skill_frontend_3">Blade</string>
+    <string name="skill_frontend_4">Tailwind CSS</string>
+    <string name="skill_frontend_5">Alpine.js</string>
+    <string name="skill_data_1">MySQL</string>
+    <string name="skill_data_2">PostgreSQL</string>
+    <string name="skill_data_3">SQLite</string>
+    <string name="skill_data_4">MongoDB</string>
+    <string name="skill_data_5">Redis</string>
+    <string name="skill_tools_1">Git</string>
+    <string name="skill_tools_2">GitHub</string>
+    <string name="skill_tools_3">GitLab</string>
+    <string name="skill_tools_4">Postman</string>
+    <string name="skill_tools_5">Docker</string>
+    <string name="skill_tools_6">Vite</string>
+    <string name="skill_tools_7">Playwright</string>
+    <string name="skills_empty_title">No skill groups to show</string>
+    <string name="skills_empty_body">Choose another category to see my technical toolkit.</string>
+
+    <!-- ================= Experience ================= -->
+    <string name="experience_title">Experience</string>
+    <string name="experience_subtitle">Backend engineering, SaaS delivery, and AI-powered applications.</string>
+    <string name="experience_independent_role">Independent Software Developer</string>
+    <string name="experience_independent_period">November 2024 — Present</string>
+    <string name="experience_independent_summary">Developing custom software applications, backend systems, APIs, and business solutions for clients across different industries.</string>
+    <string name="experience_independent_focus">Backend engineering · Full-stack development · SaaS applications · Business systems</string>
+    <string name="experience_independent_c1">Laravel applications and backend systems</string>
+    <string name="experience_independent_c2">Relational database design</string>
+    <string name="experience_independent_c3">REST APIs and frontend integration</string>
+    <string name="experience_independent_c4">Authentication and business workflows</string>
+    <string name="experience_independent_c5">Third-party integrations</string>
+    <string name="experience_independent_c6">Debugging and maintenance</string>
+    <string name="experience_independent_t1">PHP</string>
+    <string name="experience_independent_t2">Laravel</string>
+    <string name="experience_independent_t3">Vue.js</string>
+    <string name="experience_independent_t4">Python</string>
+    <string name="experience_independent_t5">FastAPI</string>
+    <string name="experience_independent_t6">REST APIs</string>
+    <string name="experience_independent_t7">MySQL</string>
+    <string name="experience_independent_t8">JavaScript</string>
+    <string name="experience_bixosoft_role">Software Engineer Intern</string>
+    <string name="experience_bixosoft_org">BixoSoft</string>
+    <string name="experience_bixosoft_period">June 2026 — August 2026</string>
+    <string name="experience_bixosoft_summary">Contributed to VisitorGhost AI, an AI-powered website auditing SaaS.</string>
+    <string name="experience_bixosoft_focus">Laravel modules · Queues · Browser automation · AI integration</string>
+    <string name="experience_bixosoft_c1">Laravel 12 modules and REST APIs</string>
+    <string name="experience_bixosoft_c2">Authentication, RBAC, and MySQL functionality</string>
+    <string name="experience_bixosoft_c3">Redis queues and background processing</string>
+    <string name="experience_bixosoft_c4">Playwright browser scanning</string>
+    <string name="experience_bixosoft_c5">Gemini API integration</string>
+    <string name="experience_bixosoft_c6">Artifact capture and processing workflows</string>
+    <string name="experience_bixosoft_c7">Translated requirements from a 53-page SRS into functional modules</string>
+    <string name="experience_bixosoft_c8">Approximately 130 GitLab commits</string>
+    <string name="experience_bixosoft_t1">Laravel 12</string>
+    <string name="experience_bixosoft_t2">PHP 8.2</string>
+    <string name="experience_bixosoft_t3">MySQL</string>
+    <string name="experience_bixosoft_t4">Redis</string>
+    <string name="experience_bixosoft_t5">Playwright</string>
+    <string name="experience_bixosoft_t6">Gemini API</string>
+    <string name="experience_contributions_label">Selected contributions</string>
+    <string name="experience_technologies_label">Technologies</string>
+    <string name="experience_focus_label">Focus areas</string>
+
+    <!-- ================= Services ================= -->
+    <string name="services_title">Services</string>
+    <string name="services_deliverables_label">Deliverables</string>
+    <string name="services_subtitle">How I can work with you, and what each engagement delivers.</string>
+    <string name="services_1_title">SaaS Product Development</string>
+    <string name="services_1_summary">Multi-tenant platforms, client portals, admin dashboards, role-based access systems, and SaaS MVPs.</string>
+    <string name="services_1_d1">Multi-tenant architecture</string>
+    <string name="services_1_d2">Client portals</string>
+    <string name="services_1_d3">Admin dashboards</string>
+    <string name="services_1_d4">Role-based access</string>
+    <string name="services_1_d5">SaaS MVPs</string>
+    <string name="services_2_title">AI-Powered Applications</string>
+    <string name="services_2_summary">LLM integrations, intelligent reporting, document processing, structured data extraction, and AI-powered product features.</string>
+    <string name="services_2_d1">LLM integrations</string>
+    <string name="services_2_d2">Intelligent reporting</string>
+    <string name="services_2_d3">Document processing</string>
+    <string name="services_2_d4">Structured data extraction</string>
+    <string name="services_2_d5">AI product features</string>
+    <string name="services_3_title">Custom Business Solutions</string>
+    <string name="services_3_summary">CRM and ERP systems, inventory management, order management, supplier portals, and internal business applications.</string>
+    <string name="services_3_d1">CRM and ERP systems</string>
+    <string name="services_3_d2">Inventory management</string>
+    <string name="services_3_d3">Order management</string>
+    <string name="services_3_d4">Supplier portals</string>
+    <string name="services_3_d5">Internal business apps</string>
+    <string name="services_4_title">Backend &amp; REST API Engineering</string>
+    <string name="services_4_summary">Laravel backends, REST APIs, authentication, authorization, database architecture, and third-party integrations.</string>
+    <string name="services_4_d1">Laravel backends</string>
+    <string name="services_4_d2">REST APIs</string>
+    <string name="services_4_d3">Authentication and authorization</string>
+    <string name="services_4_d4">Database architecture</string>
+    <string name="services_4_d5">Third-party integrations</string>
+    <string name="services_5_title">AI Integration &amp; Workflow Automation</string>
+    <string name="services_5_summary">Automated reporting, API-based automation, data-processing workflows, and intelligent notifications.</string>
+    <string name="services_5_d1">Automated reporting</string>
+    <string name="services_5_d2">API-based automation</string>
+    <string name="services_5_d3">Data-processing workflows</string>
+    <string name="services_5_d4">Intelligent notifications</string>
+    <string name="services_6_title">Full-Stack Web Applications</string>
+    <string name="services_6_summary">Laravel and Vue applications, interactive dashboards, management portals, and API-driven interfaces.</string>
+    <string name="services_6_d1">Laravel and Vue apps</string>
+    <string name="services_6_d2">Interactive dashboards</string>
+    <string name="services_6_d3">Management portals</string>
+    <string name="services_6_d4">API-driven interfaces</string>
+    <string name="services_7_title">Ongoing Development &amp; Team Collaboration</string>
+    <string name="services_7_summary">Feature development, integrations, debugging, maintenance, and agency development support.</string>
+    <string name="services_7_d1">Feature development</string>
+    <string name="services_7_d2">Integrations</string>
+    <string name="services_7_d3">Debugging</string>
+    <string name="services_7_d4">Maintenance</string>
+    <string name="services_7_d5">Agency development support</string>
+
+    <!-- ================= Testimonials ================= -->
+    <string name="testimonials_title">Client feedback</string>
+    <string name="testimonials_subtitle">What clients say about working with me.</string>
+    <string name="testimonial_1_name">Murad Faridi</string>
+    <string name="testimonial_1_rating">5.0</string>
+    <string name="testimonial_1_role">CEO · BixoSoft</string>
+    <string name="testimonial_1_project">VisitorGhost AI SaaS</string>
+    <string name="testimonial_1_quote">Throughout the work, Bilal displayed professionalism, a strong work ethic, and the ability to collaborate effectively within a team. He was punctual, receptive to feedback, and consistently delivered quality work within given timelines. We found him to be sincere, hardworking, and technically proficient. We wish him continued success in all future endeavors.</string>
+    <string name="testimonial_1_related">Laravel backend · Redis queues · Playwright integration · Gemini API</string>
+    <string name="testimonials_pager_hint">Swipe to read more</string>
+    <string name="testimonials_position">%1$d of %2$d</string>
+
+    <!-- ================= Contact ================= -->
+    <string name="contact_title">Have a project in mind?</string>
+    <string name="contact_subtitle">Tell me what you are building and where you need help.</string>
+    <string name="contact_action_email">Email me</string>
+    <string name="contact_action_whatsapp">WhatsApp me</string>
+    <string name="contact_action_copy">Copy email address</string>
+    <string name="contact_details_title">Contact details</string>
+    <string name="contact_profiles_title">Profiles</string>
+    <string name="contact_no_form_title">No forms, no noise</string>
+    <string name="contact_no_form_body">There is no inquiry form in this app because there is no backend behind it. Email and WhatsApp reach me directly, and both are one tap away.</string>
+    <string name="contact_error_no_app">No app on this device can handle that action.</string>
+    <string name="contact_error_link">Could not open that link. Please try again.</string>
+    <string name="contact_channel_email">Email</string>
+    <string name="contact_channel_phone">Phone / WhatsApp</string>
+    <string name="contact_channel_location">Location</string>
+    <string name="contact_channel_remote">Remote collaboration</string>
+    <string name="contact_channel_linkedin">LinkedIn</string>
+    <string name="contact_channel_github">GitHub</string>
+    <string name="contact_channel_instagram">Instagram</string>
+    <string name="contact_channel_website">Website</string>
+    <string name="contact_channel_x">X</string>
+    <string name="contact_channel_value_linkedin">bilal-aqeel</string>
+    <string name="contact_channel_value_github">@bilal3110</string>
+    <string name="contact_channel_value_instagram">@bilalaqeel.dev</string>
+    <string name="contact_channel_value_website">bilaldeveloper.vercel.app</string>
+    <string name="contact_channel_value_x">x.com/bilaal_dev</string>
+
+    <!-- ================= States ================= -->
+    <string name="state_loading">Loading portfolio…</string>
+    <string name="state_error_title">Something went wrong</string>
+    <string name="state_error_body">The local portfolio data could not be loaded.</string>
+    <string name="state_empty_title">Nothing here yet</string>
+    <string name="state_empty_body">Content will appear here once it is available.</string>
+
+    <!-- ================= Accessibility ================= -->
+    <string name="a11y_avatar">Profile initials for Bilal Aqeel</string>
+    <string name="a11y_open_project">Open project details</string>
+    <string name="a11y_expand_section">Expand or collapse section</string>
+    <string name="a11y_availability_dot">Available for work</string>
+    <string name="a11y_project_tag">Technology</string>
+    <string name="a11y_bottom_navigation">Primary navigation</string>
+    <string name="a11y_rating">Rated %1$s out of 5</string>
+
+</resources>

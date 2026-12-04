@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        The portfolio uses a single, deliberately dark identity in both system
+        modes, so the night variant inherits the same token mapping.
+    -->
+    <style name="Base.Theme.MyPortfolioApp" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorPrimaryContainer">@color/color_primary_muted</item>
+        <item name="colorOnPrimaryContainer">@color/color_primary_variant</item>
+        <item name="colorSecondary">@color/color_primary_variant</item>
+        <item name="colorOnSecondary">@color/color_background</item>
+        <item name="colorSecondaryContainer">@color/color_primary_muted</item>
+        <item name="colorOnSecondaryContainer">@color/color_primary_variant</item>
+
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="colorSurfaceVariant">@color/color_surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/color_text_secondary</item>
+        <item name="colorSurfaceContainer">@color/color_surface_elevated</item>
+        <item name="colorSurfaceContainerHigh">@color/color_surface_elevated</item>
+
+        <item name="colorOutline">@color/color_outline</item>
+        <item name="colorOutlineVariant">@color/color_outline_subtle</item>
+        <item name="colorError">@color/color_error</item>
+
+        <item name="android:windowBackground">@color/color_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="q">false</item>
+
+        <!-- Component defaults -->
+        <item name="materialCardViewStyle">@style/Widget.Portfolio.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Portfolio.Button</item>
+        <item name="chipStyle">@style/Widget.Portfolio.Chip</item>
+        <item name="bottomNavigationStyle">@style/Widget.Portfolio.BottomNavigation</item>
+        <item name="snackbarStyle">@style/Widget.Portfolio.Snackbar</item>
+        <item name="snackbarTextViewStyle">@style/Widget.Portfolio.Snackbar.Text</item>
+    </style>
+
+    <style name="Theme.MyPortfolioApp" parent="Base.Theme.MyPortfolioApp" />
+
+</resources>
